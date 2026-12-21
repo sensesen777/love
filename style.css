@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffc0cb, #ff69b4);
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 45px 30px;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.heart {
+    font-size: 75px;
+    margin-bottom: 15px;
+    animation: heartbeat 1s infinite;
+}
+
+h1 {
+    color: #e84393;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#yesBtn {
+    background: #ff4f91;
+    color: white;
+    transform: scale(1);
+    position: relative;
+    z-index: 2;
+}
+
+#noBtn {
+    background: #ddd;
+    color: #555;
+}
+
+button:hover {
+    filter: brightness(1.08);
+}
+
+#message {
+    margin-top: 25px;
+    color: #e84393;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.letter-container {
+    width: 100%;
+    max-width: 550px;
+    animation: appear 0.8s ease;
+}
+
+.letter {
+    background: #fffafc;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    border: 3px solid #ffb6d0;
+}
+
+.letter-heart {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.letter p {
+    color: #555;
+    line-height: 1.8;
+    margin: 20px 0;
+    font-size: 16px;
+}
+
+.letter h3 {
+    color: #e84393;
+    margin-top: 25px;
+}
+
+.signature {
+    font-style: italic;
+    color: #e84393 !important;
+    font-weight: bold;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
